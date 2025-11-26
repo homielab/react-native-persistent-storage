@@ -46,14 +46,12 @@ PersistentStorage.clear()
 
 | Feature              | **@homielab/react-native-persistent-storage**            | **@react-native-async-storage/async-storage**                | **react-native-mmkv**                                                    |
 | -------------------- | -------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------------ |
-| **Storage Type**     | Native key-value (SharedPreferences / NSUserDefaults)    | JavaScript-backed storage (SQLite/rocksdb on some platforms) | Native key-value storage (C++ backend, memory-mapped)                    |
+| **Storage Type**     | Native key-value (SharedPreferences / NSUserDefaults)    | JavaScript-backed storage (SQLite) | Native key-value storage (C++ backend (Tencent/MMKV))                    |
 | **Performance**      | Fast for small values; uses native storage directly      | Slower for large/frequent writes; JS bridge overhead         | Extremely fast; near-native speed, memory-mapped                         |
 | **Threading**        | Non-blocking; native APIs handle persistence efficiently | Async but uses JS thread; can block UI on heavy ops          | Zero JS thread blocking; reads/writes are almost instant                 |
 | **Data Size**        | Small values (strings)                                   | Small to medium values (strings, JSON)                       | Small to medium values, optimized for large datasets                     |
 | **Persistence**      | Persistent on device                                     | Persistent on device                                         | Persistent on device                                                     |
 | **Encryption**       | None by default                                          | None by default                                              | Optional encryption built-in                                             |
-| **API Complexity**   | Simple: `setItem`, `getItem`, `removeItem`, `clear`      | Similar: `setItem`, `getItem`, `removeItem`, `clear`         | Simple: `set`, `get`, `delete`, `clear`; supports typed storage          |
-| **Platform Support** | iOS / Android                                            | iOS / Android / Web                                          | iOS / Android                                                            |
 | **Use Cases**        | Small persistent values: tokens, flags, settings         | Medium persistent values; general-purpose                    | High-performance storage: large datasets, frequent reads/writes, caching |
 
 ### 🔹 Key Takeaways
