@@ -1,18 +1,17 @@
 {
-  "$schema": "https://nitro.margelo.com/nitro.schema.json",
-  "cxxNamespace": ["persistentstorage"],
+  "cxxNamespace": ["homielab_reactnativepersistentstorage"],
   "ios": {
-    "iosModuleName": "PersistentStorage"
+    "iosModuleName": "ReactNativePersistentStorage"
   },
   "android": {
-    "androidNamespace": ["persistentstorage"],
-    "androidCxxLibName": "PersistentStorage"
+    "androidNamespace": ["homielab","reactnativepersistentstorage"],
+    "androidCxxLibName": "homielab_reactnativepersistentstorage"
   },
   "autolinking": {
-    "PersistentStorage": {
-      "swift": "PersistentStorage",
-      "kotlin": "PersistentStorage"
+    "ReactNativePersistentStorage": {
+      "swift": "ReactNativePersistentStorage",
+      "kotlin": "ReactNativePersistentStorage"
     }
   },
-  "ignorePaths": ["**/node_modules"]
+  "ignorePaths": ["node_modules"]
 }

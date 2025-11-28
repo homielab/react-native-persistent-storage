@@ -4,6 +4,5 @@
   "jsxSingleQuote": true,
   "bracketSameLine": true,
   "trailingComma": "none",
-  "semi": false,
   "endOfLine": "auto"
 }
